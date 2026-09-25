@@ -53,8 +53,8 @@ export default function Contact() {
         className="relative overflow-hidden max-w-3xl mx-auto p-8 md:p-12 lg:p-16"
       >
         <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 tracking-tight">
-            Let's build something <span className="text-gradient">extraordinary</span>.
+          <h2 className="mb-4 font-sans text-3xl font-semibold tracking-tight md:text-4xl">
+            Let&apos;s build something <span className="font-serif text-[1.08em] font-normal italic">extraordinary</span>.
           </h2>
           <p className="text-white/60 text-lg">
             I'm currently open for new opportunities. Send me a message and I'll get back to you.

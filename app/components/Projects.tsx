@@ -224,11 +224,16 @@ export default function Projects() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
       >
-        <SectionHeader>Projects</SectionHeader>
+        <SectionHeader
+          eyebrow="Selected work"
+          title="Personal"
+          accent="projects"
+          description="A selection of products I took from idea to something people can open."
+        />
 
         <div className="space-y-16 md:space-y-24">
           {PROJECTS.map((project, index) => (
-            <div key={index} className="flex flex-col lg:flex-row gap-6 lg:gap-16 items-center">
+            <article key={index} className="flex flex-col lg:flex-row gap-6 lg:gap-16 items-center">
 
               <div className="w-full lg:w-3/5 group relative">
                 <div className="absolute -inset-[2px] rounded-[18px] opacity-20 blur-[2px] transition-all duration-500" />
@@ -277,7 +282,7 @@ export default function Projects() {
                 </div>
               </div>
 
-            </div>
+            </article>
           ))}
         </div>
       </motion.div>

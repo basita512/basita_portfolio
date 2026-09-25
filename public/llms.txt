@@ -1,0 +1,30 @@
+# Basita Tashfeen
+
+> Basita Tashfeen is a software engineer in Hyderabad, India, who builds agentic AI systems, real-time voice products, and full-stack web applications.
+
+Basita Tashfeen ships production AI agents, voice intelligence pipelines, and full-stack products with Python, FastAPI, LangGraph, MCP, RAG, and Next.js.
+
+Canonical site: https://basita-tashfeen.vercel.app/
+
+## Work experience
+
+- Full Stack Developer, InvoiceComply (June 2026–present). LangGraph support agent for Zoho Desk with human approval gates. Two MCP servers for live product APIs. GST invoice and credit-note compliance across FastAPI and Next.js. SAP purchase-order locks that block financial edits on active invoices.
+- Implementation Engineer, Zenius-IT Services Pvt Ltd (June 2024–June 2026). Voice AI receptionist for appointments and patient queries. Sub-second RAG IVR with queue transfer and human handoff. Live call pipeline using Faster-Whisper, WebSockets, and Kafka summaries. React call-center UI for transcripts, analytics, and agent tracking.
+
+## Personal projects
+
+- Career Page Builder: multi-tenant SaaS for branded company career pages. https://career-page-builder-fe.vercel.app/
+- Math Mentor AI: JEE math agent with text, speech, and image input. https://aimathmentor-hwn5xtsc4ade5zfwx3ksbza.streamlit.app/
+- Real Time AI Voice Orchestrator: low-latency voice assistant that cites uploaded documents. https://github.com/basita512/RealTime_AI_Voice_Orchestrator
+- Trade Portfolio AI Chatbot: hybrid RAG finance assistant with a feedback loop. https://github.com/basita512/TradePortfolio_Chatbot
+
+## Stack
+
+Python, FastAPI, LangChain, LangGraph, RAG, MCP, Next.js, React, TypeScript, PostgreSQL, Redis, Kafka, WebSockets.
+
+## Contact
+
+- Email: mail2basita@gmail.com
+- GitHub: https://github.com/basita512
+- LinkedIn: https://www.linkedin.com/in/basita512
+- X: https://x.com/justAnotherDevv

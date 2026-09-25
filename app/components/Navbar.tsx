@@ -1,67 +1,54 @@
 "use client";
 
 import { motion } from "motion/react";
-import { useState, useEffect } from 'react';
-import Button from './ui/Button';
 
-const RESUME_LINK = process.env.NEXT_PUBLIC_RESUME_LINK;
+const RESUME_LINK = process.env.NEXT_PUBLIC_RESUME_LINK || "#";
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const links = [
-    { name: 'Experience', href: '#experience' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Contact', href: '#contact' },
-  ];
-
   return (
-    <motion.nav
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'py-4 glass border-b border-white/10' : 'py-6'
-        }`}
+    <motion.header
+      initial={{ y: -24, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+      className="fixed top-5 left-0 right-0 z-50 flex justify-center px-4"
     >
-      <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-24 flex items-center">
-        <div className="flex-1 flex justify-start">
-          <a href="#" className="text-lg font-semibold tracking-tight whitespace-nowrap">
-            Basita Tashfeen
-          </a>
-        </div>
-
-        <div className="hidden md:flex items-center justify-center flex-1 gap-8">
-          {links.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className="text-sm font-medium text-white/60 hover:text-white transition-colors"
-            >
-              {link.name}
-            </a>
-          ))}
-        </div>
-
-        <div className="flex-1 flex justify-end items-center gap-4">
-          <Button
-            href={RESUME_LINK}
-            target="_blank"
-            variant="outline"
-            className="px-4 py-2 text-xs md:text-sm bg-white/5 md:bg-transparent"
-          >
-            Resume
-          </Button>
-        </div>
-      </div>
-    </motion.nav>
+      <nav className="flex items-center gap-1 rounded-full border border-white/10 bg-black/50 p-1.5 shadow-[0_10px_40px_rgba(0,0,0,0.35)] backdrop-blur-md">
+        <a
+          href="#hero"
+          aria-label="Basita Tashfeen"
+          className="relative flex h-9 w-9 items-center justify-center rounded-full"
+        >
+          <span className="absolute inset-0 rounded-full border border-white/25" />
+          <span className="font-serif relative text-[13px] italic leading-none">BT</span>
+        </a>
+        <span className="mx-1 hidden h-5 w-px bg-white/15 sm:block" />
+        <a href="#hero" className="rounded-full bg-white/10 px-3 py-1.5 text-xs text-white sm:text-sm">
+          Home
+        </a>
+        <a href="#experience" className="rounded-full px-3 py-1.5 text-xs text-white/70 transition hover:text-white sm:text-sm">
+          Work
+        </a>
+        <a href="#projects" className="rounded-full px-3 py-1.5 text-xs text-white/70 transition hover:text-white sm:text-sm">
+          Projects
+        </a>
+        <a
+          href={RESUME_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-full px-3 py-1.5 text-xs text-white/70 transition hover:text-white sm:text-sm"
+        >
+          Resume
+        </a>
+        <a
+          href="#contact"
+          className="ml-1 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-xs text-white backdrop-blur-md sm:px-4 sm:py-2 sm:text-sm"
+        >
+          Say hi
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3 w-3" aria-hidden>
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </a>
+      </nav>
+    </motion.header>
   );
 }

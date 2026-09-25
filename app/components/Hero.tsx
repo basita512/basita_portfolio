@@ -18,15 +18,15 @@ export default function Hero() {
           </div>
 
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">
-              Hi, I'm Basita.
+            <h1 className="font-serif text-5xl font-normal italic tracking-tight md:text-6xl lg:text-7xl">
+              Hi, I&apos;m Basita.
             </h1>
-            <h2 className="text-2xl md:text-3xl text-white/70 font-medium tracking-tight">
-              Software Developer building Gen AI apps.
+            <h2 className="font-sans text-2xl font-medium tracking-tight text-white/70 md:text-3xl">
+              Software Engineer building agentic AI and full-stack products.
             </h2>
-            <h3 className="text-lg text-white/50 max-w-xl mx-auto md:mx-0 leading-relaxed font-normal">
-              I build scalable AI orchestrators, real-time voice intelligence pipelines, and modern web applications with a focus on performance and user experience.
-            </h3>
+            <p className="mx-auto max-w-xl text-lg font-normal leading-relaxed text-white/50 md:mx-0">
+              I ship AI agents, voice systems, and full-stack applications with Python, FastAPI, LangGraph, MCP, RAG, and Next.js.
+            </p>
           </div>
 
           <div className="space-y-8 pt-4">
@@ -44,17 +44,18 @@ export default function Hero() {
             </div>
 
             <div className="flex items-center justify-center md:justify-start gap-3">
-              <SocialLink href="https://github.com/basita512" icon={<Github size={20} />} />
-              <SocialLink href="https://linkedin.com/in/basita512" icon={<Linkedin size={20} />} />
+              <SocialLink href="https://github.com/basita512" label="Basita Tashfeen on GitHub" icon={<Github size={20} />} />
+              <SocialLink href="https://www.linkedin.com/in/basita512" label="Basita Tashfeen on LinkedIn" icon={<Linkedin size={20} />} />
               <SocialLink
                 href="https://x.com/justAnotherDevv"
+                label="Basita Tashfeen on X"
                 icon={
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
                 }
               />
-              <SocialLink href="mailto:mail2basita@gmail.com" icon={<Mail size={20} />} />
+              <SocialLink href="mailto:mail2basita@gmail.com" label="Email Basita Tashfeen" icon={<Mail size={20} />} />
             </div>
           </div>
         </div>
@@ -62,7 +63,7 @@ export default function Hero() {
         <div className="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 relative rounded-full overflow-hidden border border-white/10 shrink-0">
           <img
             src="/self/me.jpg"
-            alt="Basita Tashfeen"
+            alt="Portrait of Basita Tashfeen, a software engineer in Hyderabad"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
@@ -72,12 +73,13 @@ export default function Hero() {
   );
 }
 
-function SocialLink({ href, icon }: { href: string; icon: React.ReactNode }) {
+function SocialLink({ href, icon, label }: { href: string; icon: React.ReactNode; label: string }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={label}
       className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-white/70 hover:text-white hover:bg-white/10 transition-all"
     >
       {icon}

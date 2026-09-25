@@ -22,7 +22,13 @@ export default function Skills() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
       >
-        <SectionHeader>Skills</SectionHeader>
+        <SectionHeader
+          eyebrow="Stack"
+          title="Technical"
+          accent="toolkit"
+          align="center"
+          description="Languages and systems I use to ship."
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {Object.entries(SKILLS).map(([category, skills], index) => (

@@ -26,7 +26,7 @@ export default function Button({
     type = "button",
     disabled = false,
 }: ButtonProps) {
-    const baseStyles = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium transition-all duration-300 disabled:opacity-50 disabled:pointer-events-none";
+    const baseStyles = "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-sans text-sm tracking-tight transition-all duration-300 disabled:opacity-50 disabled:pointer-events-none";
 
     const variants = {
         primary: "bg-white text-black hover:bg-white/90",
